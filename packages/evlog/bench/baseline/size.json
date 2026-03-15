@@ -18,12 +18,12 @@
     {
       "entry": "adapter/sentry",
       "raw": 6148,
-      "gzip": 2381
+      "gzip": 2382
     },
     {
       "entry": "adapter/otlp",
       "raw": 5850,
-      "gzip": 2139
+      "gzip": 2140
     },
     {
       "entry": "enrichers",
@@ -38,7 +38,7 @@
     {
       "entry": "adapter/posthog",
       "raw": 4895,
-      "gzip": 1520
+      "gzip": 1521
     },
     {
       "entry": "adapter/fs",
@@ -58,7 +58,7 @@
     {
       "entry": "adapter/axiom",
       "raw": 3315,
-      "gzip": 1332
+      "gzip": 1333
     },
     {
       "entry": "browser",
@@ -78,7 +78,7 @@
     {
       "entry": "adapter/better-stack",
       "raw": 2682,
-      "gzip": 1101
+      "gzip": 1102
     },
     {
       "entry": "framework/elysia",
@@ -123,6 +123,6 @@
   ],
   "total": {
     "raw": 103662,
-    "gzip": 38808
+    "gzip": 38813
   }
 }
